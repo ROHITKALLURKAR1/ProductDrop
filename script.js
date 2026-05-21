@@ -1,7 +1,7 @@
 // ═══════════════════════════════════════════
 //  CONFIG — change this password!
 // ═══════════════════════════════════════════
-const ADMIN_PASSWORD = 'admin123';   // <-- change this before use
+const ADMIN_PASSWORD = 'Rohit@2005';   // <-- change this before use
 const STORAGE_KEY    = 'productdrop_links';
 const SESSION_KEY    = 'productdrop_admin';
 
